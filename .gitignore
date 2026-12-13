@@ -1,0 +1,9 @@
+*.mp4
+*.wav
+*.jpg
+*.png
+*.otf
+*.ttf
+attacks.csv
+__pycache__/
+.venv/

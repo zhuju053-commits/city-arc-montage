@@ -1,0 +1,9 @@
+{
+  "fps": 30, "size": [1280, 720], "audio": "music.wav",
+  "cuts": [0, 1, 2, 4],
+  "shots": [
+    {"file": "01.jpg"},
+    {"file": "02.jpg"},
+    {"file": "03.jpg", "end": [0.5, 0.15, 1.6], "move": [0.1, 0.8]}
+  ]
+}

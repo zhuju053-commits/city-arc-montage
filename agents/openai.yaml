@@ -1,0 +1,11 @@
+interface:
+  display_name: 城市弧线快切
+  short_description: 用实拍素材的自然轮廓衔接城市风物，按音乐卡点并推近收尾
+  default_prompt: 用 $city-arc-montage 按永州第十版的方式，为这座城市剪一条弧线快切宣传片。
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
